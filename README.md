@@ -1,24 +1,26 @@
 # Bollywood Blockbuster Quiz
 
-A multiplayer Bollywood trivia game using Node.js, Express and Socket.IO.
-
-## Features
-- Create a private room and share a 5-character room code
-- Friends can join from their phones or computers
-- Live question flow, 20-second timer, scoring and leaderboard
-- 50 original quiz prompts across movies, actors, songs, directors and more
-- Responsive layout for mobile and desktop
+A real-time team Bollywood quiz for one shared host screen and team phones.
 
 ## Run locally
-1. Install Node.js 18 or newer.
-2. In this folder, run `npm install`.
-3. Run `npm start`.
-4. Open `http://localhost:3000`.
+- Install Node.js 18 or later.
+- Run `npm install`
+- Run `npm start`
+- Open `http://localhost:3000`
 
-## Deploy on Render
-1. Upload this project to a new GitHub repository.
-2. In Render, choose **New + → Web Service** and connect that repository.
-3. Use build command `npm install` and start command `npm start`.
-4. Choose the free instance if available in your account, then deploy.
+## How to play
+1. On the main screen, create a host game and share the five-character room code.
+2. Each team opens the same site on a phone, enters its team name and room code, and keeps the buzzer page open.
+3. The host selects a category and point tile. The clue appears on the shared screen.
+4. Teams buzz from their phones. The first buzz is shown on the host screen.
+5. The host judges the spoken answer using Correct answer or Wrong answer.
+6. First-attempt correct answer earns full points. A wrong answer loses the full question value. Remaining teams can buzz again; a correct later answer earns half points. Every incorrect attempt loses the full question value.
+7. If nobody buzzes or no team answers correctly, the host closes the question and no extra points are awarded.
 
-The room/game state is held in server memory. It is suitable for casual play on one running server; active rooms reset if the service restarts.
+## Editing questions
+Edit `questions.json`. There are 30 board entries: Story, Cast, Pair, Music and Odd One, each with 10, 20, 30, 40, 50 and 60 points. Each item needs `category`, `points`, `question`, and `answer`.
+
+## Deployment
+For Render Web Service use Build Command `npm install` and Start Command `npm start`. Keep Root Directory blank. The frontend files (`index.html`, `app.js`, `style.css`) are kept in the repository root to match the existing GitHub repository layout.
+
+Room and score data are held in memory and reset if the server restarts. For a live event, keep the host screen open throughout the game.

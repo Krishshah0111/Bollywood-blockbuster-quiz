@@ -1,41 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bollywood Blockbuster Quiz</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
-<body>
-  <main class="shell">
-    <header class="top"><div class="brand-mark">🎬</div><div><p class="eyebrow">THE ULTIMATE MOVIE NIGHT</p><h1>Bollywood <span>Blockbuster</span></h1></div></header>
-    <section id="home" class="panel">
-      <p class="intro">How well do you know Bollywood?</p>
-      <p class="muted">Create a room, invite your friends and battle it out for the top spot.</p>
-      <label>Your name</label><input id="name" maxlength="18" placeholder="Enter your name">
-      <div class="actions"><button id="create" class="primary">Create a room</button><div class="join"><input id="roomCode" maxlength="5" placeholder="ROOM CODE"><button id="join" class="secondary">Join</button></div></div>
-      <p id="homeMsg" class="message"></p>
-    </section>
-    <section id="lobby" class="panel hidden">
-      <div class="room-head"><div><p class="eyebrow">YOUR ROOM CODE</p><div id="code" class="room-code">-----</div></div><button id="copy" class="secondary small">Copy code</button></div>
-      <p class="muted">Share this code with your friends so they can join.</p>
-      <h2>Players <span id="playerCount" class="count">0</span></h2><ul id="players" class="players"></ul>
-      <div id="hostControls"><label>Questions per game</label><select id="questionCount"><option value="10">10 questions</option><option value="15">15 questions</option><option value="20">20 questions</option></select><button id="start" class="primary full">Start game</button></div>
-      <p id="lobbyMsg" class="message"></p>
-    </section>
-    <section id="game" class="panel hidden">
-      <div class="game-meta"><span id="progress">QUESTION 1 / 10</span><span id="timer">20</span></div>
-      <div class="bar"><div id="barFill"></div></div>
-      <div class="tags"><span id="category"></span><span id="difficulty"></span></div>
-      <h2 id="question" class="question">Question goes here</h2>
-      <div id="options" class="options"></div>
-      <p id="feedback" class="message"></p>
-      <h3>Live scores</h3><ul id="scores" class="scores"></ul>
-    </section>
-    <section id="results" class="panel hidden">
-      <p class="eyebrow">GAME COMPLETE</p><h2 class="result-title">What a blockbuster!</h2><p class="muted">Here's your final leaderboard.</p><ol id="finalScores" class="final-scores"></ol>
-      <button id="backHome" class="primary full">Play another round</button>
-    </section>
-    <footer>Bollywood trivia • Play with friends • Have fun!</footer>
-  </main>
-  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bollywood Blockbuster Quiz</title><link rel="stylesheet" href="/style.css"></head><body><main class="shell"><header class="top"><div class="brand-mark">🎬</div><div><p class="eyebrow">THE ULTIMATE BOLLYWOOD SHOWDOWN</p><h1>Bollywood <span>Blockbuster</span></h1></div></header>
+<section id="home" class="panel"><h2>Let's play!</h2><p class="muted">Create a game on the big screen, then let teams join from their phones.</p><label>Your name / host name</label><input id="hostName" placeholder="Host name"><button id="create" class="primary full">Create host game</button><div class="or">OR JOIN AS A TEAM</div><label>Team name</label><input id="teamName" placeholder="e.g. Padhal Lions"><label>Game code</label><input id="roomCode" maxlength="5" placeholder="5-LETTER CODE" class="code-input"><button id="join" class="secondary full">Join and get buzzer</button><p id="homeMsg" class="message"></p></section>
+<section id="host" class="hidden"><div class="hostbar"><div>GAME CODE <strong id="hostCode"></strong></div><button id="copy" class="secondary small">Copy invite code</button></div><div class="scores-panel"><h2>Teams & scores</h2><div id="teamScores" class="team-scores"></div></div><section id="boardView" class="panel"><div class="section-head"><div><p class="eyebrow">CHOOSE YOUR CHALLENGE</p><h2>Pick a category and points</h2></div><span id="progress" class="muted"></span></div><div id="board" class="board"></div></section><section id="questionView" class="panel hidden"><div class="question-top"><span id="qCategory" class="tag"></span><span id="qPoints" class="tag"></span></div><p class="eyebrow">READ THE CLUE AND BUZZ IN!</p><div id="qText" class="question-text"></div><div id="buzzStatus" class="buzz-status">Waiting for a team to buzz…</div><div id="hostActions" class="host-actions hidden"><button id="wrong" class="danger">Wrong answer</button><button id="right" class="primary">Correct answer</button></div><div id="closeActions" class="host-actions"><button id="closeQ" class="secondary">No more buzzers / close question</button></div><div id="afterActions" class="host-actions hidden"><button id="reveal" class="secondary">Reveal answer</button><button id="next" class="primary">Next question</button></div><p id="answerText" class="answer-text"></p></section></section>
+<section id="team" class="panel hidden"><p class="eyebrow">YOU ARE PLAYING AS</p><h2 id="teamLabel"></h2><p class="muted">Keep this screen open. When a question appears on the main screen, tap the buzzer as quickly as you can.</p><div id="teamWait" class="team-wait">Waiting for the next question…</div><button id="buzz" class="buzz-button" disabled>BUZZ!</button><p id="teamMsg" class="message"></p><div id="teamScore" class="team-score"></div></section><footer>Bollywood trivia • Team showdown • Have fun!</footer></main><script src="/socket.io/socket.io.js"></script><script src="/app.js"></script></body></html>

@@ -1,552 +1,182 @@
 [
   {
-    "category": "Movies",
-    "difficulty": "Easy",
-    "question": "Which film features the characters Rancho, Farhan and Raju?",
-    "answer": "3 Idiots",
-    "options": [
-      "Chhichhore",
-      "Munna Bhai M.B.B.S.",
-      "Dil Chahta Hai"
-    ]
+    "category": "Story",
+    "points": 10,
+    "question": "A carefree young man meets a spirited woman on a European trip. After they fall in love, he follows her to Punjab to win her family’s approval.",
+    "answer": "Dilwale Dulhania Le Jayenge"
   },
   {
-    "category": "Movies",
-    "difficulty": "Easy",
-    "question": "In which film does Shah Rukh Khan play Raj Malhotra?",
-    "answer": "Dilwale Dulhania Le Jayenge",
-    "options": [
-      "Kuch Kuch Hota Hai",
-      "Mohabbatein",
-      "Kabhi Khushi Kabhie Gham"
-    ]
+    "category": "Story",
+    "points": 20,
+    "question": "Three engineering students challenge a rigid college system while one of them hides a painful personal story.",
+    "answer": "3 Idiots"
   },
   {
-    "category": "Movies",
-    "difficulty": "Easy",
-    "question": "Which movie is set around a group of friends travelling to Spain?",
-    "answer": "Zindagi Na Milegi Dobara",
-    "options": [
-      "Dil Chahta Hai",
-      "Yeh Jawaani Hai Deewani",
-      "Bhaag Milkha Bhaag"
-    ]
+    "category": "Story",
+    "points": 30,
+    "question": "A man travels across India to fulfil a promise made to his late mother and reconnects with his roots.",
+    "answer": "Swades"
   },
   {
-    "category": "Movies",
-    "difficulty": "Easy",
-    "question": "What is the name of the college in the film Main Hoon Na?",
-    "answer": "St. Paul's College",
-    "options": [
-      "St. Xavier's College",
-      "National College",
-      "Delhi College"
-    ]
+    "category": "Story",
+    "points": 40,
+    "question": "A hearing-impaired couple fall in love, but their relationship is tested by a series of misunderstandings and family pressures.",
+    "answer": "Barfi!"
   },
   {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "Which 2012 film marked the directorial debut of Gauri Shinde?",
-    "answer": "English Vinglish",
-    "options": [
-      "Dear Zindagi",
-      "Piku",
-      "Wake Up Sid"
-    ]
+    "category": "Story",
+    "points": 50,
+    "question": "A village faces an impossible tax burden and challenges the British to a cricket match to win its freedom from the levy.",
+    "answer": "Lagaan"
   },
   {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "In Chak De! India, what sport does the Indian women's team play?",
-    "answer": "Field hockey",
-    "options": [
-      "Cricket",
-      "Football",
-      "Basketball"
-    ]
+    "category": "Story",
+    "points": 60,
+    "question": "A young man raised in a small town enters the world of competitive dance, carrying the ambition of a friend who can no longer dance.",
+    "answer": "ABCD: Any Body Can Dance"
   },
   {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "Which film features the fictional kingdom of Mahishmati?",
-    "answer": "Baahubali",
-    "options": [
-      "Padmaavat",
-      "Jodhaa Akbar",
-      "Bajirao Mastani"
-    ]
+    "category": "Cast",
+    "points": 10,
+    "question": "Which actor played the lead role of Rancho?",
+    "answer": "Aamir Khan"
   },
   {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "Who directed the film Queen (2014)?",
-    "answer": "Vikas Bahl",
-    "options": [
-      "Anurag Kashyap",
-      "Rajkumar Hirani",
-      "Abhishek Kapoor"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Hard",
-    "question": "Which 1957 film directed by Mehboob Khan won the Filmfare Award for Best Film?",
-    "answer": "Mother India",
-    "options": [
-      "Pyaasa",
-      "Naya Daur",
-      "Do Aankhen Barah Haath"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Hard",
-    "question": "Who directed the 1960 film Mughal-e-Azam?",
-    "answer": "K. Asif",
-    "options": [
-      "Bimal Roy",
-      "Guru Dutt",
-      "V. Shantaram"
-    ]
-  },
-  {
-    "category": "Actors",
-    "difficulty": "Easy",
-    "question": "Who played the title role in the film Bajrangi Bhaijaan?",
-    "answer": "Salman Khan",
-    "options": [
-      "Aamir Khan",
-      "Ajay Devgn",
-      "Akshay Kumar"
-    ]
-  },
-  {
-    "category": "Actors",
-    "difficulty": "Easy",
-    "question": "Which actor is popularly known as the 'Khiladi' of Bollywood?",
-    "answer": "Akshay Kumar",
-    "options": [
-      "Shah Rukh Khan",
-      "Salman Khan",
-      "Saif Ali Khan"
-    ]
-  },
-  {
-    "category": "Actors",
-    "difficulty": "Easy",
+    "category": "Cast",
+    "points": 20,
     "question": "Who played Geet in Jab We Met?",
-    "answer": "Kareena Kapoor Khan",
-    "options": [
-      "Priyanka Chopra",
-      "Deepika Padukone",
-      "Katrina Kaif"
-    ]
+    "answer": "Kareena Kapoor Khan"
   },
   {
-    "category": "Actors",
-    "difficulty": "Easy",
-    "question": "Which actor played Circuit in the Munna Bhai films?",
-    "answer": "Arshad Warsi",
-    "options": [
-      "Boman Irani",
-      "Sanjay Dutt",
-      "Jimmy Shergill"
-    ]
+    "category": "Cast",
+    "points": 30,
+    "question": "Which actor portrayed the mathematician Anand Kumar in Super 30?",
+    "answer": "Hrithik Roshan"
   },
   {
-    "category": "Actors",
-    "difficulty": "Medium",
-    "question": "Who portrayed Milkha Singh in Bhaag Milkha Bhaag?",
-    "answer": "Farhan Akhtar",
-    "options": [
-      "Ranveer Singh",
-      "Shahid Kapoor",
-      "Abhishek Bachchan"
-    ]
+    "category": "Cast",
+    "points": 40,
+    "question": "Who played the title character in the film Piku?",
+    "answer": "Deepika Padukone"
   },
   {
-    "category": "Actors",
-    "difficulty": "Medium",
-    "question": "Which actress made her Hindi film debut in Om Shanti Om?",
-    "answer": "Deepika Padukone",
-    "options": [
-      "Anushka Sharma",
-      "Sonam Kapoor",
-      "Kangana Ranaut"
-    ]
+    "category": "Cast",
+    "points": 50,
+    "question": "Which actor played the antagonist Kancha Cheena in Agneepath (2012)?",
+    "answer": "Sanjay Dutt"
   },
   {
-    "category": "Actors",
-    "difficulty": "Medium",
-    "question": "Who played the lead role of Safeena in Gully Boy?",
-    "answer": "Alia Bhatt",
-    "options": [
-      "Kalki Koechlin",
-      "Shraddha Kapoor",
-      "Taapsee Pannu"
-    ]
+    "category": "Cast",
+    "points": 60,
+    "question": "Who portrayed the dual roles of Vijay and Don in the 1978 film Don?",
+    "answer": "Amitabh Bachchan"
   },
   {
-    "category": "Actors",
-    "difficulty": "Medium",
-    "question": "Which actor played Peshwa Bajirao in Bajirao Mastani?",
-    "answer": "Ranveer Singh",
-    "options": [
-      "Shahid Kapoor",
-      "Ranbir Kapoor",
-      "Vicky Kaushal"
-    ]
+    "category": "Pair",
+    "points": 10,
+    "question": "Which actor- actress pair played Raj and Simran in Dilwale Dulhania Le Jayenge?",
+    "answer": "Shah Rukh Khan and Kajol"
   },
   {
-    "category": "Actors",
-    "difficulty": "Hard",
-    "question": "Who played the iconic character Vijay in Deewaar (1975)?",
-    "answer": "Amitabh Bachchan",
-    "options": [
-      "Dharmendra",
-      "Shashi Kapoor",
-      "Vinod Khanna"
-    ]
+    "category": "Pair",
+    "points": 20,
+    "question": "Who played the lead pair in Yeh Jawaani Hai Deewani?",
+    "answer": "Ranbir Kapoor and Deepika Padukone"
   },
   {
-    "category": "Actors",
-    "difficulty": "Hard",
-    "question": "Which actor portrayed the title character in the 1964 film Guide?",
-    "answer": "Dev Anand",
-    "options": [
-      "Raj Kapoor",
-      "Dilip Kumar",
-      "Guru Dutt"
-    ]
+    "category": "Pair",
+    "points": 30,
+    "question": "Which pair starred as Prem and Nisha in Hum Aapke Hain Koun..! ?",
+    "answer": "Salman Khan and Madhuri Dixit"
   },
   {
-    "category": "Songs",
-    "difficulty": "Easy",
-    "question": "Which film features the song 'Badtameez Dil'?",
-    "answer": "Yeh Jawaani Hai Deewani",
-    "options": [
-      "Aashiqui 2",
-      "Cocktail",
-      "Student of the Year"
-    ]
+    "category": "Pair",
+    "points": 40,
+    "question": "Which actors played Murad and Safeena in Gully Boy?",
+    "answer": "Ranveer Singh and Alia Bhatt"
   },
   {
-    "category": "Songs",
-    "difficulty": "Easy",
-    "question": "'Chaiyya Chaiyya' is from which film?",
-    "answer": "Dil Se..",
-    "options": [
-      "Taal",
-      "Rangeela",
-      "Pardes"
-    ]
+    "category": "Pair",
+    "points": 50,
+    "question": "Which pair played Aman and Naina in Kal Ho Naa Ho?",
+    "answer": "Shah Rukh Khan and Preity Zinta"
   },
   {
-    "category": "Songs",
-    "difficulty": "Easy",
-    "question": "Which singer is known for the song 'Tum Hi Ho' from Aashiqui 2?",
-    "answer": "Arijit Singh",
-    "options": [
-      "Atif Aslam",
-      "Sonu Nigam",
-      "Mohit Chauhan"
-    ]
+    "category": "Pair",
+    "points": 60,
+    "question": "Which pair played the leads in the romantic drama Veer-Zaara?",
+    "answer": "Shah Rukh Khan and Preity Zinta"
   },
   {
-    "category": "Songs",
-    "difficulty": "Easy",
-    "question": "'Gallan Goodiyaan' features in which film?",
-    "answer": "Dil Dhadakne Do",
-    "options": [
-      "Zindagi Na Milegi Dobara",
-      "Kapoor & Sons",
-      "Baar Baar Dekho"
-    ]
+    "category": "Music",
+    "points": 10,
+    "question": "Who sang the song Kal Ho Naa Ho (title track)?",
+    "answer": "Sonu Nigam"
   },
   {
-    "category": "Songs",
-    "difficulty": "Medium",
-    "question": "Who composed the music for the film Rockstar?",
-    "answer": "A. R. Rahman",
-    "options": [
-      "Pritam",
-      "Shankar-Ehsaan-Loy",
-      "Amit Trivedi"
-    ]
+    "category": "Music",
+    "points": 20,
+    "question": "Which playback singer sang Tum Hi Ho from Aashiqui 2?",
+    "answer": "Arijit Singh"
   },
   {
-    "category": "Songs",
-    "difficulty": "Medium",
-    "question": "'Kajra Re' is from which movie?",
-    "answer": "Bunty Aur Babli",
-    "options": [
-      "Dhoom 2",
-      "Guru",
-      "Jhoom Barabar Jhoom"
-    ]
+    "category": "Music",
+    "points": 30,
+    "question": "Who sang the original version of Chaiyya Chaiyya from Dil Se..?",
+    "answer": "Sukhwinder Singh and Sapna Awasthi"
   },
   {
-    "category": "Songs",
-    "difficulty": "Medium",
-    "question": "Which singer performed 'Kal Ho Naa Ho' (title track)?",
-    "answer": "Sonu Nigam",
-    "options": [
-      "Udit Narayan",
-      "Kunal Ganjawala",
-      "Shaan"
-    ]
+    "category": "Music",
+    "points": 40,
+    "question": "Which singer is known for the song Mitwa from Kabhi Alvida Naa Kehna?",
+    "answer": "Shafqat Amanat Ali"
   },
   {
-    "category": "Songs",
-    "difficulty": "Medium",
-    "question": "The song 'Aankhon Mein Teri' appears in which film?",
-    "answer": "Om Shanti Om",
-    "options": [
-      "Don",
-      "Partner",
-      "Jab We Met"
-    ]
+    "category": "Music",
+    "points": 50,
+    "question": "Who sang the female version of Agar Tum Saath Ho from Tamasha?",
+    "answer": "Alka Yagnik"
   },
   {
-    "category": "Songs",
-    "difficulty": "Hard",
-    "question": "Who composed the soundtrack of the 1988 film Qayamat Se Qayamat Tak?",
-    "answer": "Anand-Milind",
-    "options": [
-      "Nadeem-Shravan",
-      "Laxmikant-Pyarelal",
-      "Bappi Lahiri"
-    ]
+    "category": "Music",
+    "points": 60,
+    "question": "Which singer joined Lata Mangeshkar for the song Jiya Jale from Dil Se..?",
+    "answer": "M. G. Sreekumar"
   },
   {
-    "category": "Songs",
-    "difficulty": "Hard",
-    "question": "Who sang the original Hindi version of 'Mere Sapno Ki Rani'?",
-    "answer": "Kishore Kumar",
-    "options": [
-      "Mohammed Rafi",
-      "Mukesh",
-      "Manna Dey"
-    ]
+    "category": "Odd One",
+    "points": 10,
+    "question": "Which one is not a film directed by Rajkumar Hirani: 3 Idiots, PK, Dangal or Sanju?",
+    "answer": "Dangal"
   },
   {
-    "category": "Directors & More",
-    "difficulty": "Easy",
-    "question": "Who directed the film Dangal?",
-    "answer": "Nitesh Tiwari",
-    "options": [
-      "Rajkumar Hirani",
-      "Kabir Khan",
-      "Siddharth Anand"
-    ]
+    "category": "Odd One",
+    "points": 20,
+    "question": "Which one is not part of the YRF spy universe: Pathaan, Tiger 3, War or Chennai Express?",
+    "answer": "Chennai Express"
   },
   {
-    "category": "Directors & More",
-    "difficulty": "Easy",
-    "question": "Which filmmaker directed the Golmaal series starring Ajay Devgn?",
-    "answer": "Rohit Shetty",
-    "options": [
-      "Priyadarshan",
-      "Anees Bazmee",
-      "David Dhawan"
-    ]
+    "category": "Odd One",
+    "points": 30,
+    "question": "Which one is not a film featuring the trio of Akshay Kumar, Suniel Shetty and Paresh Rawal: Hera Pheri, Phir Hera Pheri, Welcome or Awara Paagal Deewana?",
+    "answer": "Welcome"
   },
   {
-    "category": "Directors & More",
-    "difficulty": "Easy",
-    "question": "Who directed the film Taare Zameen Par?",
-    "answer": "Aamir Khan",
-    "options": [
-      "Amole Gupte",
-      "Rakeysh Omprakash Mehra",
-      "Ashutosh Gowariker"
-    ]
+    "category": "Odd One",
+    "points": 40,
+    "question": "Which one is not a Sanjay Leela Bhansali film: Devdas, Guzaarish, Bajirao Mastani or Jodhaa Akbar?",
+    "answer": "Jodhaa Akbar"
   },
   {
-    "category": "Directors & More",
-    "difficulty": "Medium",
-    "question": "Who directed the 2001 film Lagaan?",
-    "answer": "Ashutosh Gowariker",
-    "options": [
-      "Sanjay Leela Bhansali",
-      "Farhan Akhtar",
-      "Karan Johar"
-    ]
+    "category": "Odd One",
+    "points": 50,
+    "question": "Which one is not a Vishal-Shekhar music album/film soundtrack: Om Shanti Om, Dostana, Chennai Express or Rockstar?",
+    "answer": "Rockstar"
   },
   {
-    "category": "Directors & More",
-    "difficulty": "Medium",
-    "question": "Which production company is associated with the Yash Chopra family?",
-    "answer": "Yash Raj Films",
-    "options": [
-      "Dharma Productions",
-      "Rajshri Productions",
-      "Excel Entertainment"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Medium",
-    "question": "Who directed the film Andhadhun?",
-    "answer": "Sriram Raghavan",
-    "options": [
-      "Vishal Bhardwaj",
-      "Neeraj Pandey",
-      "Shoojit Sircar"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Medium",
-    "question": "Which actor made his directorial debut with the film Dil Chahta Hai?",
-    "answer": "Farhan Akhtar",
-    "options": [
-      "Abhishek Kapoor",
-      "Zoya Akhtar",
-      "Karan Johar"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Hard",
-    "question": "Who directed the 1955 classic Pyaasa?",
-    "answer": "Guru Dutt",
-    "options": [
-      "Raj Kapoor",
-      "Bimal Roy",
-      "Chetan Anand"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Hard",
-    "question": "Who was the cinematographer of the film Lagaan?",
-    "answer": "Anil Mehta",
-    "options": [
-      "Santosh Sivan",
-      "Binod Pradhan",
-      "Ravi K. Chandran"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Hard",
-    "question": "Which film won the National Film Award for Best Feature Film in 1992?",
-    "answer": "Thevar Magan",
-    "options": [
-      "Sargam",
-      "Dharavi",
-      "Suraj Ka Satvan Ghoda"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Easy",
-    "question": "In which film does the character Rancho say 'All is well'?",
-    "answer": "3 Idiots",
-    "options": [
-      "PK",
-      "Munna Bhai M.B.B.S.",
-      "Chhichhore"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "Which film follows a man who wakes up in a world where nobody remembers the Beatles?",
-    "answer": "Yesterday",
-    "options": [
-      "Rock On!!",
-      "Secret Superstar",
-      "Fan"
-    ]
-  },
-  {
-    "category": "Actors",
-    "difficulty": "Medium",
-    "question": "Who played the role of Kabir in the film War (2019)?",
-    "answer": "Hrithik Roshan",
-    "options": [
-      "Tiger Shroff",
-      "John Abraham",
-      "Shahid Kapoor"
-    ]
-  },
-  {
-    "category": "Songs",
-    "difficulty": "Medium",
-    "question": "Which composer duo created the music for Dil Chahta Hai?",
-    "answer": "Shankar-Ehsaan-Loy",
-    "options": [
-      "Vishal-Shekhar",
-      "Salim-Sulaiman",
-      "Jatin-Lalit"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Easy",
-    "question": "Who directed the film Kaho Naa... Pyaar Hai?",
-    "answer": "Rakesh Roshan",
-    "options": [
-      "Subhash Ghai",
-      "Raj Kanwar",
-      "Sanjay Gupta"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Hard",
-    "question": "Which 1975 film featured the characters Jai and Veeru?",
-    "answer": "Sholay",
-    "options": [
-      "Deewaar",
-      "Yaadon Ki Baaraat",
-      "Hera Pheri"
-    ]
-  },
-  {
-    "category": "Actors",
-    "difficulty": "Hard",
-    "question": "Who played the role of Bhuvan in Lagaan?",
-    "answer": "Aamir Khan",
-    "options": [
-      "Ajay Devgn",
-      "Shah Rukh Khan",
-      "Hrithik Roshan"
-    ]
-  },
-  {
-    "category": "Songs",
-    "difficulty": "Hard",
-    "question": "Who sang 'Pehla Nasha' from Jo Jeeta Wohi Sikandar along with Sadhana Sargam?",
-    "answer": "Udit Narayan",
-    "options": [
-      "Kumar Sanu",
-      "Abhijeet",
-      "Sonu Nigam"
-    ]
-  },
-  {
-    "category": "Directors & More",
-    "difficulty": "Medium",
-    "question": "Which director made the films Barfi! and Jagga Jasoos?",
-    "answer": "Anurag Basu",
-    "options": [
-      "Imtiaz Ali",
-      "Rajkumar Hirani",
-      "Vishal Bhardwaj"
-    ]
-  },
-  {
-    "category": "Movies",
-    "difficulty": "Medium",
-    "question": "In the film Piku, what is the name of Piku's father?",
-    "answer": "Bhashkor Banerjee",
-    "options": [
-      "Brijmohan",
-      "Raghunath",
-      "Dinanath"
-    ]
+    "category": "Odd One",
+    "points": 60,
+    "question": "Which one is not a film in which Irrfan Khan played a leading role: Piku, Hindi Medium, The Lunchbox or Barfi!?",
+    "answer": "Barfi!"
   }
 ]
