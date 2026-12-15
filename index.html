@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bollywood Blockbuster Quiz</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div class="brand-mark">🎬</div><div><p class="eyebrow">THE ULTIMATE MOVIE NIGHT</p><h1>Bollywood <span>Blockbuster</span></h1></div></header>
+    <section id="home" class="panel">
+      <p class="intro">How well do you know Bollywood?</p>
+      <p class="muted">Create a room, invite your friends and battle it out for the top spot.</p>
+      <label>Your name</label><input id="name" maxlength="18" placeholder="Enter your name">
+      <div class="actions"><button id="create" class="primary">Create a room</button><div class="join"><input id="roomCode" maxlength="5" placeholder="ROOM CODE"><button id="join" class="secondary">Join</button></div></div>
+      <p id="homeMsg" class="message"></p>
+    </section>
+    <section id="lobby" class="panel hidden">
+      <div class="room-head"><div><p class="eyebrow">YOUR ROOM CODE</p><div id="code" class="room-code">-----</div></div><button id="copy" class="secondary small">Copy code</button></div>
+      <p class="muted">Share this code with your friends so they can join.</p>
+      <h2>Players <span id="playerCount" class="count">0</span></h2><ul id="players" class="players"></ul>
+      <div id="hostControls"><label>Questions per game</label><select id="questionCount"><option value="10">10 questions</option><option value="15">15 questions</option><option value="20">20 questions</option></select><button id="start" class="primary full">Start game</button></div>
+      <p id="lobbyMsg" class="message"></p>
+    </section>
+    <section id="game" class="panel hidden">
+      <div class="game-meta"><span id="progress">QUESTION 1 / 10</span><span id="timer">20</span></div>
+      <div class="bar"><div id="barFill"></div></div>
+      <div class="tags"><span id="category"></span><span id="difficulty"></span></div>
+      <h2 id="question" class="question">Question goes here</h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="message"></p>
+      <h3>Live scores</h3><ul id="scores" class="scores"></ul>
+    </section>
+    <section id="results" class="panel hidden">
+      <p class="eyebrow">GAME COMPLETE</p><h2 class="result-title">What a blockbuster!</h2><p class="muted">Here's your final leaderboard.</p><ol id="finalScores" class="final-scores"></ol>
+      <button id="backHome" class="primary full">Play another round</button>
+    </section>
+    <footer>Bollywood trivia • Play with friends • Have fun!</footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>

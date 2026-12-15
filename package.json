@@ -1,0 +1,16 @@
+{
+  "name": "bollywood-blockbuster-quiz",
+  "version": "1.0.0",
+  "description": "A multiplayer Bollywood trivia quiz built with Node.js, Express and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
