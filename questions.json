@@ -2,181 +2,199 @@
   {
     "category": "Story",
     "points": 10,
-    "question": "A carefree young man meets a spirited woman on a European trip. After they fall in love, he follows her to Punjab to win her family’s approval.",
-    "answer": "Dilwale Dulhania Le Jayenge"
+    "question": "A young man meets a woman during a train journey. Despite opposition from her strict family, he sets out to win her love.",
+    "answer": "Dilwale Dulhania Le Jayenge (DDLJ)"
   },
   {
     "category": "Story",
     "points": 20,
-    "question": "Three engineering students challenge a rigid college system while one of them hides a painful personal story.",
+    "question": "Three engineering students share a hostel room. Years later, two of them set out on a journey to find their long-lost friend, who had inspired them to question the conventional education system.",
     "answer": "3 Idiots"
   },
   {
     "category": "Story",
     "points": 30,
-    "question": "A man travels across India to fulfil a promise made to his late mother and reconnects with his roots.",
-    "answer": "Swades"
+    "question": "After losing his memory every 15 minutes, a wealthy businessman uses photographs, notes and tattoos on his body to track down the person responsible for his girlfriend's murder.",
+    "answer": "Ghajini (2008)"
   },
   {
     "category": "Story",
     "points": 40,
-    "question": "A hearing-impaired couple fall in love, but their relationship is tested by a series of misunderstandings and family pressures.",
-    "answer": "Barfi!"
+    "question": "A visually impaired young woman falls in love with a charming tour guide who helps her experience the world. Years later, after regaining her eyesight, she discovers that the man she loved is hiding a dangerous secret that changes everything.",
+    "answer": "Fanaa (2006)"
   },
   {
     "category": "Story",
     "points": 50,
-    "question": "A village faces an impossible tax burden and challenges the British to a cricket match to win its freedom from the levy.",
-    "answer": "Lagaan"
+    "question": "A man returns to India after spending several years abroad to visit his childhood nanny. While staying in her village, he becomes involved in local problems and gradually questions his priorities, identity and sense of responsibility towards his homeland.",
+    "answer": "Swades (2004)"
   },
   {
     "category": "Story",
     "points": 60,
-    "question": "A young man raised in a small town enters the world of competitive dance, carrying the ambition of a friend who can no longer dance.",
-    "answer": "ABCD: Any Body Can Dance"
+    "question": "A young couple wins an all-expenses-paid holiday at a luxury resort. What begins as an exciting getaway soon turns into a disturbing psychological game when the resort's owner introduces a set of seemingly simple rules, with consequences that become increasingly terrifying.",
+    "answer": "Table No. 21 (2013)"
   },
   {
     "category": "Cast",
     "points": 10,
-    "question": "Which actor played the lead role of Rancho?",
+    "question": "In the movie 3 Idiots, which actor played the character Rancho (Ranchhoddas Shamaldas Chanchad)?",
     "answer": "Aamir Khan"
   },
   {
     "category": "Cast",
     "points": 20,
-    "question": "Who played Geet in Jab We Met?",
+    "question": "In Jab We Met, who played the lively and talkative character Geet Dhillon?",
     "answer": "Kareena Kapoor Khan"
   },
   {
     "category": "Cast",
     "points": 30,
-    "question": "Which actor portrayed the mathematician Anand Kumar in Super 30?",
-    "answer": "Hrithik Roshan"
-  },
-  {
-    "category": "Cast",
-    "points": 40,
-    "question": "Who played the title character in the film Piku?",
-    "answer": "Deepika Padukone"
-  },
-  {
-    "category": "Cast",
-    "points": 50,
-    "question": "Which actor played the antagonist Kancha Cheena in Agneepath (2012)?",
+    "question": "In the 2012 film Agneepath, who portrayed the ruthless antagonist Kancha Cheena?",
     "answer": "Sanjay Dutt"
   },
   {
     "category": "Cast",
-    "points": 60,
-    "question": "Who portrayed the dual roles of Vijay and Don in the 1978 film Don?",
+    "points": 40,
+    "question": "In Piku (2015), which veteran actor played Bhaskor Banerjee, the eccentric father who is obsessed with his digestive system?",
     "answer": "Amitabh Bachchan"
   },
   {
+    "category": "Cast",
+    "points": 50,
+    "question": "In the 2006 film Don, which actress played the character Roma Bhagat, who joins the police to avenge her brother's death?",
+    "answer": "Priyanka Chopra"
+  },
+  {
+    "category": "Cast",
+    "points": 60,
+    "question": "In the 2006 film Rang De Basanti, which actor portrayed Flight Lieutenant Ajay Rathod, the Indian Air Force pilot whose death becomes a turning point in the film?",
+    "answer": "R. Madhavan"
+  },
+  {
     "category": "Pair",
     "points": 10,
-    "question": "Which actor- actress pair played Raj and Simran in Dilwale Dulhania Le Jayenge?",
-    "answer": "Shah Rukh Khan and Kajol"
+    "question": "Who were the lead actors in the 2013 Bollywood film Chennai Express?",
+    "answer": "Shah Rukh Khan and Deepika Padukone"
   },
   {
     "category": "Pair",
     "points": 20,
-    "question": "Who played the lead pair in Yeh Jawaani Hai Deewani?",
-    "answer": "Ranbir Kapoor and Deepika Padukone"
+    "question": "In Bajirao Mastani (2015), Ranveer Singh is caught between two women. Name the actresses who played Mastani and Kashibai, respectively.",
+    "answer": "Deepika Padukone (Mastani) and Priyanka Chopra (Kashibai)"
   },
   {
     "category": "Pair",
     "points": 30,
-    "question": "Which pair starred as Prem and Nisha in Hum Aapke Hain Koun..! ?",
-    "answer": "Salman Khan and Madhuri Dixit"
+    "question": "Ranbir Kapoor and Priyanka Chopra played an unusual romantic pair in a film where one character could neither hear nor speak, while the other had autism. Name the film.",
+    "answer": "Barfi! (2012)"
   },
   {
     "category": "Pair",
     "points": 40,
-    "question": "Which actors played Murad and Safeena in Gully Boy?",
-    "answer": "Ranveer Singh and Alia Bhatt"
+    "question": "In 2 States (2014), Arjun Kapoor and Alia Bhatt portray a couple from two different Indian states. Name the two characters they play.",
+    "answer": "Krish Malhotra and Ananya Swaminathan"
   },
   {
     "category": "Pair",
     "points": 50,
-    "question": "Which pair played Aman and Naina in Kal Ho Naa Ho?",
-    "answer": "Shah Rukh Khan and Preity Zinta"
+    "question": "Ranbir Kapoor and Deepika Padukone shared the screen as a romantic pair in two very different films, one set around travel and friendship, and the other around a passionate relationship. Name both films.",
+    "answer": "Yeh Jawaani Hai Deewani (2013) and Tamasha (2015)"
   },
   {
     "category": "Pair",
     "points": 60,
-    "question": "Which pair played the leads in the romantic drama Veer-Zaara?",
-    "answer": "Shah Rukh Khan and Preity Zinta"
+    "question": "A mistaken tiffin delivery in Mumbai leads to an unusual bond between a lonely office worker and a housewife. The two begin communicating through handwritten notes tucked inside the tiffin. Name the two lead actors who portray this unlikely pair.",
+    "answer": "Irrfan Khan and Nimrat Kaur — The Lunchbox (2013)"
   },
   {
     "category": "Music",
     "points": 10,
-    "question": "Who sang the song Kal Ho Naa Ho (title track)?",
-    "answer": "Sonu Nigam"
+    "question": "Play the audio clip. Identify the playback singer.",
+    "answer": "Arijit Singh",
+    "song": "Channa Mereya – Ae Dil Hai Mushkil (2016)",
+    "audio": "audio/01_Channa_Mereya.mp3"
   },
   {
     "category": "Music",
     "points": 20,
-    "question": "Which playback singer sang Tum Hi Ho from Aashiqui 2?",
-    "answer": "Arijit Singh"
+    "question": "Play the audio clip. Identify the playback singer.",
+    "answer": "Sonu Nigam",
+    "song": "Kal Ho Naa Ho (Title Song) – Kal Ho Naa Ho (2003)",
+    "audio": "audio/02_Kal_Ho_Naa_Ho.mp3"
   },
   {
     "category": "Music",
     "points": 30,
-    "question": "Who sang the original version of Chaiyya Chaiyya from Dil Se..?",
-    "answer": "Sukhwinder Singh and Sapna Awasthi"
+    "question": "Play the audio clip. Identify the playback singers.",
+    "answer": "A.R. Rahman, Javed Ali and Mohit Chauhan",
+    "song": "Kun Faya Kun – Rockstar (2011)",
+    "audio": "audio/03_Kun_Faya_Kun.mp3"
   },
   {
     "category": "Music",
     "points": 40,
-    "question": "Which singer is known for the song Mitwa from Kabhi Alvida Naa Kehna?",
-    "answer": "Shafqat Amanat Ali"
+    "question": "Play the audio clip. Identify both playback singers.",
+    "answer": "Alka Yagnik and Arijit Singh",
+    "song": "Agar Tum Saath Ho – Tamasha (2015)",
+    "audio": "audio/04_Agar_Tum_Saath_Ho.mp3"
   },
   {
     "category": "Music",
     "points": 50,
-    "question": "Who sang the female version of Agar Tum Saath Ho from Tamasha?",
-    "answer": "Alka Yagnik"
+    "question": "Play the audio clip. Identify both playback singers.",
+    "answer": "Shreya Ghoshal and Mohit Chauhan",
+    "song": "Saans – Jab Tak Hai Jaan (2012)",
+    "audio": "audio/05_Saans.mp3"
   },
   {
     "category": "Music",
     "points": 60,
-    "question": "Which singer joined Lata Mangeshkar for the song Jiya Jale from Dil Se..?",
-    "answer": "M. G. Sreekumar"
+    "question": "Play the audio clip. Identify both playback singers.",
+    "answer": "Udit Narayan and Sadhana Sargam",
+    "song": "Pehla Nasha – Jo Jeeta Wohi Sikandar (1992)",
+    "audio": "audio/06_Pehla_Nasha.mp3"
   },
   {
     "category": "Odd One",
     "points": 10,
-    "question": "Which one is not a film directed by Rajkumar Hirani: 3 Idiots, PK, Dangal or Sanju?",
-    "answer": "Dangal"
+    "question": "Which of these films was NOT directed by Rohit Shetty?\nA. Chennai Express\nB. Singham\nC. Bol Bachchan\nD. Housefull 2",
+    "answer": "D. Housefull 2",
+    "reasoning": "Housefull 2 was directed by Sajid Khan, while the other three were directed by Rohit Shetty."
   },
   {
     "category": "Odd One",
     "points": 20,
-    "question": "Which one is not part of the YRF spy universe: Pathaan, Tiger 3, War or Chennai Express?",
-    "answer": "Chennai Express"
+    "question": "Which of these actors did NOT play a role in Kabhi Khushi Kabhie Gham (2001)?\nA. Hrithik Roshan\nB. Kareena Kapoor\nC. Rani Mukerji\nD. Saif Ali Khan",
+    "answer": "D. Saif Ali Khan",
+    "reasoning": "The other three actors appeared in Kabhi Khushi Kabhie Gham. Saif Ali Khan did not."
   },
   {
     "category": "Odd One",
     "points": 30,
-    "question": "Which one is not a film featuring the trio of Akshay Kumar, Suniel Shetty and Paresh Rawal: Hera Pheri, Phir Hera Pheri, Welcome or Awara Paagal Deewana?",
-    "answer": "Welcome"
+    "question": "Choose the odd one out.\nA. Tum Hi Ho – Aashiqui 2\nB. Channa Mereya – Ae Dil Hai Mushkil\nC. Gerua – Dilwale\nD. Tera Ban Jaunga – Kabir Singh",
+    "answer": "D. Tera Ban Jaunga – Kabir Singh",
+    "reasoning": "The first three songs feature Arijit Singh as a playback singer, whereas Tera Ban Jaunga is sung by Akhil Sachdeva and Tulsi Kumar."
   },
   {
     "category": "Odd One",
     "points": 40,
-    "question": "Which one is not a Sanjay Leela Bhansali film: Devdas, Guzaarish, Bajirao Mastani or Jodhaa Akbar?",
-    "answer": "Jodhaa Akbar"
+    "question": "Choose the odd one out.\nA. Dangal\nB. Bhaag Milkha Bhaag\nC. Mary Kom\nD. Chak De! India",
+    "answer": "D. Chak De! India",
+    "reasoning": "The first three films are based on the lives of real-life sports personalities — the Phogat family, Milkha Singh and Mary Kom. Chak De! India is a fictional sports drama."
   },
   {
     "category": "Odd One",
     "points": 50,
-    "question": "Which one is not a Vishal-Shekhar music album/film soundtrack: Om Shanti Om, Dostana, Chennai Express or Rockstar?",
-    "answer": "Rockstar"
+    "question": "Choose the odd one out.\nA. Circuit – Munna Bhai M.B.B.S.\nB. Chatur – 3 Idiots\nC. Baburao – Hera Pheri\nD. Rancho – PK",
+    "answer": "D. Rancho – PK",
+    "reasoning": "The first three are correctly matched character-film pairs. Rancho is actually a character from 3 Idiots, not PK."
   },
   {
     "category": "Odd One",
     "points": 60,
-    "question": "Which one is not a film in which Irrfan Khan played a leading role: Piku, Hindi Medium, The Lunchbox or Barfi!?",
-    "answer": "Barfi!"
+    "question": "Choose the odd one out.\nA. Andaz Apna Apna\nB. Jaane Bhi Do Yaaro\nC. Chashme Buddoor\nD. Hera Pheri",
+    "answer": "D. Hera Pheri",
+    "reasoning": "The first three films were released before 2000, whereas Hera Pheri was released in 2000."
   }
 ]

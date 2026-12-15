@@ -18,7 +18,7 @@ A real-time team Bollywood quiz for one shared host screen and team phones.
 7. If nobody buzzes or no team answers correctly, the host closes the question and no extra points are awarded.
 
 ## Editing questions
-Edit `questions.json`. There are 30 board entries: Story, Cast, Pair, Music and Odd One, each with 10, 20, 30, 40, 50 and 60 points. Each item needs `category`, `points`, `question`, and `answer`.
+Edit `questions.json`. There are 30 board entries: Story, Cast, Pair, Music and Odd One, each with 10, 20, 30, 40, 50 and 60 points. Each item needs `category`, `points`, `question`, and `answer`. Music entries also include `song` and `audio`; the host screen shows the matching audio player when a Music tile is selected. The six MP3 files are stored in `audio/`.
 
 ## Deployment
 For Render Web Service use Build Command `npm install` and Start Command `npm start`. Keep Root Directory blank. The frontend files (`index.html`, `app.js`, `style.css`) are kept in the repository root to match the existing GitHub repository layout.
